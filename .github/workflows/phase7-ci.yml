@@ -1,0 +1,32 @@
+name: phase7-ci
+
+on:
+  push:
+    paths:
+      - "phase7_production_readiness/**"
+      - ".github/workflows/phase7-ci.yml"
+  pull_request:
+    paths:
+      - "phase7_production_readiness/**"
+      - ".github/workflows/phase7-ci.yml"
+
+jobs:
+  test-phase7:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: phase7_production_readiness
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q

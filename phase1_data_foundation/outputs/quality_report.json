@@ -1,0 +1,8 @@
+{
+  "source_rows": 51717,
+  "output_rows": 12087,
+  "dropped_missing_required": 21,
+  "dropped_duplicates": 39609,
+  "rating_parse_failures": 2208,
+  "cost_parse_failures": 0
+}

@@ -1,0 +1,12 @@
+{
+  "mandatory_filters": {
+    "location": "bellandur",
+    "budget_range": {
+      "min_cost_for_two": 0,
+      "max_cost_for_two": 2000
+    },
+    "cuisine": "north indian",
+    "minimum_rating": 4.0
+  },
+  "optional_preferences": {}
+}

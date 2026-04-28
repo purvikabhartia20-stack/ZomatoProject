@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment files (keep .env.example, ignore actual secrets)
+.env
+.env.local
+phase2_user_preference_capture/.env
+phase8_streamlit_deployment/.streamlit/secrets.toml
+
+# Next.js
+phase5_recommendation_delivery/frontend_nextjs/.next/
+phase5_recommendation_delivery/frontend_nextjs/node_modules/
+
+# Large data files — too big for GitHub (use Git LFS or regenerate via Phase 1)
+phase1_data_foundation/outputs/raw_zomato.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+Untitled

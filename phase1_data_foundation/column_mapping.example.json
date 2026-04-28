@@ -1,0 +1,12 @@
+{
+  "name": "restaurant_name",
+  "restaurant_name": "restaurant_name",
+  "city": "location",
+  "location": "location",
+  "cuisines": "cuisine",
+  "cuisine": "cuisine",
+  "average_cost_for_two": "cost",
+  "cost": "cost",
+  "aggregate_rating": "rating",
+  "rating": "rating"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "restaurant_name": "the kebab house",
+    "location": "bellandur",
+    "cuisine": "kebab, biryani",
+    "cost_for_two": 250.0,
+    "rating": 4.3,
+    "relevance_score": 0.8645
+  },
+  {
+    "restaurant_name": "poha on wheels",
+    "location": "bellandur",
+    "cuisine": "street food",
+    "cost_for_two": 100.0,
+    "rating": 4.1,
+    "relevance_score": 0.859
+  },
+  {
+    "restaurant_name": "apsara ice cream",
+    "location": "bellandur",
+    "cuisine": "ice cream, desserts",
+    "cost_for_two": 200.0,
+    "rating": 4.1,
+    "relevance_score": 0.844
+  },
+  {
+    "restaurant_name": "eat.fit",
+    "location": "bellandur",
+    "cuisine": "healthy food, north indian, biryani, continental, sandwich, desserts",
+    "cost_for_two": 500.0,
+    "rating": 4.4,
+    "relevance_score": 0.841
+  },
+  {
+    "restaurant_name": "polar bear",
+    "location": "bellandur",
+    "cuisine": "ice cream, desserts, beverages, sandwich",
+    "cost_for_two": 400.0,
+    "rating": 4.2,
+    "relevance_score": 0.828
+  },
+  {
+    "restaurant_name": "happy endings",
+    "location": "bellandur",
+    "cuisine": "bakery, desserts, italian",
+    "cost_for_two": 500.0,
+    "rating": 4.3,
+    "relevance_score": 0.827
+  },
+  {
+    "restaurant_name": "zayakedar",
+    "location": "bellandur",
+    "cuisine": "north indian",
+    "cost_for_two": 250.0,
+    "rating": 4.0,
+    "relevance_score": 0.8225
+  },
+  {
+    "restaurant_name": "shree khana khazana",
+    "location": "bellandur",
+    "cuisine": "north indian, chinese",
+    "cost_for_two": 450.0,
+    "rating": 4.2,
+    "relevance_score": 0.8205
+  },
+  {
+    "restaurant_name": "phulke ghar ke",
+    "location": "bellandur",
+    "cuisine": "north indian, chinese",
+    "cost_for_two": 300.0,
+    "rating": 4.0,
+    "relevance_score": 0.815
+  },
+  {
+    "restaurant_name": "udupi aatithya",
+    "location": "bellandur",
+    "cuisine": "south indian, north indian, chinese",
+    "cost_for_two": 300.0,
+    "rating": 4.0,
+    "relevance_score": 0.815
+  },
+  {
+    "restaurant_name": "baker's home",
+    "location": "bellandur",
+    "cuisine": "bakery, desserts",
+    "cost_for_two": 300.0,
+    "rating": 4.0,
+    "relevance_score": 0.815
+  },
+  {
+    "restaurant_name": "pop hop",
+    "location": "bellandur",
+    "cuisine": "ice cream, desserts",
+    "cost_for_two": 300.0,
+    "rating": 4.0,
+    "relevance_score": 0.815
+  },
+  {
+    "restaurant_name": "the salad studio",
+    "location": "bellandur",
+    "cuisine": "cafe, healthy food, salad",
+    "cost_for_two": 400.0,
+    "rating": 4.0,
+    "relevance_score": 0.8
+  },
+  {
+    "restaurant_name": "kanti sweets",
+    "location": "bellandur",
+    "cuisine": "mithai, street food",
+    "cost_for_two": 400.0,
+    "rating": 4.0,
+    "relevance_score": 0.8
+  },
+  {
+    "restaurant_name": "eden huts restaurant",
+    "location": "bellandur",
+    "cuisine": "chinese, north indian",
+    "cost_for_two": 400.0,
+    "rating": 4.0,
+    "relevance_score": 0.8
+  },
+  {
+    "restaurant_name": "box8- desi meals",
+    "location": "bellandur",
+    "cuisine": "north indian, mughlai, fast food",
+    "cost_for_two": 500.0,
+    "rating": 4.1,
+    "relevance_score": 0.799
+  },
+  {
+    "restaurant_name": "faasos",
+    "location": "bellandur",
+    "cuisine": "north indian, biryani, fast food",
+    "cost_for_two": 500.0,
+    "rating": 4.1,
+    "relevance_score": 0.799
+  },
+  {
+    "restaurant_name": "cafe jezve",
+    "location": "bellandur",
+    "cuisine": "cafe",
+    "cost_for_two": 500.0,
+    "rating": 4.0,
+    "relevance_score": 0.785
+  },
+  {
+    "restaurant_name": "mojo pizza - 2x toppings",
+    "location": "bellandur",
+    "cuisine": "pizza",
+    "cost_for_two": 600.0,
+    "rating": 4.1,
+    "relevance_score": 0.784
+  },
+  {
+    "restaurant_name": "butter side up",
+    "location": "bellandur",
+    "cuisine": "desserts, bakery",
+    "cost_for_two": 600.0,
+    "rating": 4.1,
+    "relevance_score": 0.784
+  }
+]

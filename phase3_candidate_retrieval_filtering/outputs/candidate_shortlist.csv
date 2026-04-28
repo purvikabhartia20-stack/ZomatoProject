@@ -1,0 +1,21 @@
+restaurant_name,restaurant_name_canonical,location,cuisine,cost_for_two,rating,location_normalized,cuisine_normalized,rating_component,budget_component,cuisine_component,optional_component,relevance_score
+bathinda dine,bathinda dine,bellandur,north indian,950.0,4.0,bellandur,north indian,0.4,0.285,0.2,0.0,0.885
+punjabi times,punjabi times,bellandur,north indian,1100.0,4.1,bellandur,north indian,0.41,0.27,0.2,0.0,0.88
+ruh,ruh,bellandur,"north indian, mughlai, mediterranean, iranian",1000.0,4.1,bellandur,"north indian, mughlai, mediterranean, iranian",0.41,0.3,0.16000000000000003,0.0,0.87
+chullah chandigarh,chullah chandigarh,bellandur,north indian,800.0,4.2,bellandur,north indian,0.42000000000000004,0.24,0.2,0.0,0.86
+chaarcoal,chaarcoal,bellandur,north indian,1200.0,4.0,bellandur,north indian,0.4,0.24,0.2,0.0,0.84
+samaroh,samaroh,bellandur,north indian,1200.0,4.0,bellandur,north indian,0.4,0.24,0.2,0.0,0.84
+maia - eat | bake | mom,maia eat bake mom,bellandur,"continental, north indian, beverages",1200.0,4.3,bellandur,"continental, north indian, beverages",0.43,0.24,0.16000000000000003,0.0,0.83
+dalchini,dalchini,bellandur,north indian,700.0,4.0,bellandur,north indian,0.4,0.21,0.2,0.0,0.81
+tipsy bull - the bar exchange,tipsy bull the bar exchange,bellandur,"north indian, chinese, continental, mexican",1400.0,4.4,bellandur,"north indian, chinese, continental, mexican",0.44000000000000006,0.18,0.16000000000000003,0.0,0.78
+glassy,glassy,bellandur,"north indian, chinese",1400.0,4.2,bellandur,"north indian, chinese",0.42000000000000004,0.18,0.16000000000000003,0.0,0.76
+eat.fit,eatfit,bellandur,"healthy food, north indian, biryani, continental, sandwich, desserts",500.0,4.4,bellandur,"healthy food, north indian, biryani, continental, sandwich, desserts",0.44000000000000006,0.15,0.16000000000000003,0.0,0.75
+box8- desi meals,box8 desi meals,bellandur,"north indian, mughlai, fast food",500.0,4.1,bellandur,"north indian, mughlai, fast food",0.41,0.15,0.16000000000000003,0.0,0.72
+faasos,faasos,bellandur,"north indian, biryani, fast food",500.0,4.1,bellandur,"north indian, biryani, fast food",0.41,0.15,0.16000000000000003,0.0,0.72
+shree khana khazana,shree khana khazana,bellandur,"north indian, chinese",450.0,4.2,bellandur,"north indian, chinese",0.42000000000000004,0.13499999999999998,0.16000000000000003,0.0,0.715
+eden huts restaurant,eden huts restaurant,bellandur,"chinese, north indian",400.0,4.0,bellandur,"chinese, north indian",0.4,0.12,0.16000000000000003,0.0,0.68
+zayakedar,zayakedar,bellandur,north indian,250.0,4.0,bellandur,north indian,0.4,0.075,0.2,0.0,0.675
+nook - aloft bengaluru cessna business park,nook aloft bengaluru cessna business park,bellandur,"north indian, continental, asian",1800.0,4.3,bellandur,"north indian, continental, asian",0.43,0.059999999999999984,0.16000000000000003,0.0,0.65
+phulke ghar ke,phulke ghar ke,bellandur,"north indian, chinese",300.0,4.0,bellandur,"north indian, chinese",0.4,0.09000000000000001,0.16000000000000003,0.0,0.65
+udupi aatithya,udupi aatithya,bellandur,"south indian, north indian, chinese",300.0,4.0,bellandur,"south indian, north indian, chinese",0.4,0.09000000000000001,0.16000000000000003,0.0,0.65
+momo cafe - courtyard by marriott,momo cafe courtyard by marriott,bellandur,"asian, north indian, south indian, momos",2000.0,4.2,bellandur,"asian, north indian, south indian, momos",0.42000000000000004,0.0,0.16000000000000003,0.0,0.58

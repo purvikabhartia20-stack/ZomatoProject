@@ -1,0 +1,7 @@
+{
+  "name": "restaurant_name",
+  "location": "location",
+  "cuisines": "cuisine",
+  "approx_cost(for two people)": "cost",
+  "rate": "rating"
+}
